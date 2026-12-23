@@ -1,6 +1,6 @@
 # Kick Bildirim (Android)
 
-`https://kick.com(veya istediğiniz herhangi bir Kick kanalı) canlı sohbetinde belirlediğiniz isim/kelimeler geçtiğinde Android telefonunuza anlık sesli/titreşimli bildirim gönderen Kotlin uygulaması.
+`https://kick.com (veya istediğiniz herhangi bir Kick kanalı) canlı sohbetinde belirlediğiniz isim/kelimeler geçtiğinde Android telefonunuza anlık sesli/titreşimli bildirim gönderen Kotlin uygulaması.
 
 ## Öne Çıkan Özellikler
 - **Güncel Kick Protokolü (Ekim 2026+):** Kick'in Pusher'dan geçtiği **Centrifugo** WebSocket altyapısını (`web.kick.com/api/v1/realtime/connection` + anonim guest token yenileme + ping/pong) destekler; gerekirse Pusher yedeğine düşer.
