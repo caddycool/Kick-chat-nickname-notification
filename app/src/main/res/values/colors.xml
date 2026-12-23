@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0B0E0F</color>
+    <color name="card_dark">#161A1D</color>
+    <color name="card_stroke">#272E34</color>
+    <color name="kick_green">#53FC18</color>
+    <color name="kick_green_dim">#1D3816</color>
+    <color name="status_amber">#F5A623</color>
+    <color name="status_red">#E53935</color>
+    <color name="text_primary">#F4F6F8</color>
+    <color name="text_secondary">#B0B8C1</color>
+    <color name="text_muted">#74808D</color>
+    <color name="white">#FFFFFF</color>
+</resources>
